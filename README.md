@@ -16,6 +16,7 @@ Whether you're selling inherited jewellery, cashing in old sovereigns, or liquid
 - [Tax Information](#tax-information)
 - [Market Intelligence](#market-intelligence)
 - [Safety & Verification](#safety--verification)
+- [Connect](#connect)
 
 ## Calculators & Tools
 
@@ -61,7 +62,10 @@ Whether you're selling inherited jewellery, cashing in old sovereigns, or liquid
 *Learn how to sell gold safely and profitably.*
 
 - [How to Sell Gold UK](https://londongoldexchange.co.uk/sell-gold-uk) - Complete step-by-step guide covering valuation, dealer selection, and payment.
-- [Gold Purity Explained](#) - Understanding hallmarks: 375 (9ct), 585 (14ct), 750 (18ct), 916 (22ct), 999 (24ct).
+- [Complete Guide to Selling Gold UK (2026)](https://fountainofvastknowledge.blogspot.com/2026/01/selling-gold-in-uk-complete-guide-to.html) - Comprehensive guide covering purity, pricing, and dealer selection.
+- [Understanding UK Gold Purity: 9ct vs 18ct vs 22ct vs 24ct](https://londongoldexchange.hashnode.dev/understanding-uk-gold-purity-9ct-vs-18ct-vs-22ct-vs-24ct-explained) - Technical guide to karats, hallmarks, and testing methods.
+- [How to Get the Best Price for Your Gold](https://telegra.ph/How-to-Get-the-Best-Price-for-Your-Gold-in-the-UK-2026-01-27) - Quick guide to maximising your gold's value.
+- [Gold Prices at All-Time High: Should You Sell?](https://medium.com/@dicktracey909/gold-has-been-on-a-remarkable-run-dd5f1e86bb03) - Market analysis and timing considerations.
 
 ### Key Selling Tips
 
@@ -102,6 +106,8 @@ Whether you're selling inherited jewellery, cashing in old sovereigns, or liquid
 
 *Protect yourself when selling gold.*
 
+- [5 Gold Selling Scams to Avoid](https://www.tumblr.com/fountainofvastknowledge/806862189869826048/1-the-we-dont-need-to-test-it-scam) - Common scams and how to protect yourself.
+
 ### Red Flags to Avoid
 
 - Pressure to sell immediately
@@ -117,6 +123,12 @@ Whether you're selling inherited jewellery, cashing in old sovereigns, or liquid
 - [ ] Verify physical business premises
 - [ ] Ensure written quotes provided
 - [ ] Confirm multiple payment options available
+
+## Connect
+
+- [All Links (Linktree)](https://linktr.ee/londongoldexchange)
+- [Company Profile (Crunchbase)](https://www.crunchbase.com/organization/london-gold-exchange)
+- [About Us](https://about.me/londongoldexchange)
 
 ## Contributing
 
