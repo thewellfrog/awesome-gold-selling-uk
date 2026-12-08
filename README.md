@@ -1,4 +1,4 @@
-# Awesome Gold Selling UK
+# Awesome Gold Selling UK [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of resources for selling gold in the United Kingdom - calculators, dealer directories, tax guides, and market intelligence.
 
@@ -23,10 +23,11 @@ Whether you're selling inherited jewellery, cashing in old sovereigns, or liquid
 *Free tools to value your gold before selling.*
 
 - [London Gold Exchange Calculator](https://londongoldexchange.co.uk) - Instant valuations for 9ct, 18ct, 22ct, and 24ct gold with live UK prices.
-- [Gold Calculator UK](https://londongoldexchange.co.uk/gold-calculator) - Standalone calculator for scrap gold, jewellery, and bullion.
+- [Gold Calculator UK](https://londongoldexchange.co.uk/scrap-gold-calculator) - Standalone calculator for scrap gold, jewellery, and bullion.
 - [Gold Sovereign Calculator](https://londongoldexchange.co.uk/gold-sovereign-prices-uk) - Live sovereign prices with full, half, and quarter sovereign valuations.
 - [Krugerrand Calculator](https://londongoldexchange.co.uk/krugerrand-price-uk) - Current Krugerrand prices for 1oz, 1/2oz, 1/4oz, and 1/10oz sizes.
 - [Pawn vs Sell Calculator](https://londongoldexchange.co.uk/gold-pawnbrokers-near-me) - Compare pawn loan values against outright sale prices.
+- [Jewellery Value UK](https://jewelleryvalue.co.uk/) - Free online enquiry connecting UK owners of rings, watches and gold jewellery with an independent valuer for insurance, probate or resale.
 
 ## Dealer Directories
 
@@ -40,7 +41,7 @@ Whether you're selling inherited jewellery, cashing in old sovereigns, or liquid
 
 *Track current gold prices in the UK.*
 
-- [Live Scrap Gold Prices UK](https://londongoldexchange.co.uk/prices) - Daily updated prices for all gold purities with dealer payout estimates.
+- [Live Scrap Gold Prices UK](https://londongoldexchange.co.uk/scrap-gold-prices-uk) - Daily updated prices for all gold purities with dealer payout estimates.
 - [Bullion Price Comparison](https://londongoldexchange.co.uk/price-comparison) - Compare gold and silver prices from 20+ UK dealers including Royal Mint, BullionByPost, and Hatton Garden Metals.
 - [London Bullion Market Association](https://www.lbma.org.uk/prices-and-data/precious-metal-prices) - Official London Fix prices.
 
@@ -99,8 +100,8 @@ Whether you're selling inherited jewellery, cashing in old sovereigns, or liquid
 
 *Stay informed on gold market trends.*
 
-- [Daily Gold Market Analysis](https://londongoldexchange.co.uk/market-intelligence) - AI-powered daily reports with buy/sell signals and price forecasts.
-- [Today's Market Report](https://londongoldexchange.co.uk/market-intelligence/today) - Current market conditions and outlook.
+- [LBMA Precious Metal Prices](https://www.lbma.org.uk/prices-and-data/precious-metal-prices) - Official London Bullion Market Association benchmark gold, silver, platinum and palladium prices in GBP, USD and EUR.
+- [The Royal Mint Gold Price](https://www.royalmint.com/gold-price/) - Live UK spot gold price charts and historical GBP performance from The Royal Mint.
 
 ## Safety & Verification
 
